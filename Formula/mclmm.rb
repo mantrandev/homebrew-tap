@@ -1,8 +1,8 @@
 class Mclmm < Formula
   desc "Lightweight macOS cleaner CLI (caches, Xcode, .build, brew, uninstall)"
   homepage "https://github.com/mantrandev/mclmm"
-  url "https://github.com/mantrandev/mclmm/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "a35424ec5bcb969d255e8a05e5530280c4b7b3aafaf535c527ced12a1815d984"
+  url "https://github.com/mantrandev/mclmm/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "0b8bef6a91b4db1779bf42e3ef21e59a7c77c5de61dfa0ac801aa3758797eede"
   license "MIT"
 
   def install
