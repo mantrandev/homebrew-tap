@@ -1,6 +1,6 @@
 cask "mkey-telex" do
-  version "0.0.7"
-  sha256 "f2f8e7b5fcd6fd33dce007141ec7af66b0a3b668cb37b5dfd33854a0b184c272"
+  version "0.0.8"
+  sha256 "4d541ccaae11e5c136eaf65ed6aff7382a671ca94e160c82778f4f7bb19a3641"
 
   url "https://github.com/mantrandev/Mkey/releases/download/telex-v#{version}/Mkey-telex-v#{version}.dmg"
   name "Mkey Telex"
