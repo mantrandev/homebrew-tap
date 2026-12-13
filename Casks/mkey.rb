@@ -1,6 +1,6 @@
 cask "mkey" do
-  version "0.0.7"
-  sha256 "02eb2f83a95b29a87db1bc49fdca21b5101024e9b732b972f63e6b813ce8a7be"
+  version "0.0.8"
+  sha256 "0d21826c794d6873e9dc4fc3bec27c60cdd839629c0d2b4f39d3b9f3cb3df936"
 
   url "https://github.com/mantrandev/Mkey/releases/download/v#{version}/Mkey-v#{version}.dmg"
   name "Mkey"
