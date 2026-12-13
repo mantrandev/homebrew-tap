@@ -1,6 +1,6 @@
 cask "mkey-vni" do
-  version "0.0.7"
-  sha256 "6db78bc79112da44b59c9bdf6a4bfa8427c9284c2bb25e41af492d40397aacbc"
+  version "0.0.8"
+  sha256 "7c2fa2667dc6623a626d21482bb2c5d5a697bc06de1d0baac90d9885c7a6ab67"
 
   url "https://github.com/mantrandev/Mkey/releases/download/vni-v#{version}/Mkey-vni-v#{version}.dmg"
   name "Mkey VNI"
